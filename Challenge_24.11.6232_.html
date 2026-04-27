@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge_NIM Lengkap Anda</title>
+    <style>
+        /* CSS RESET & DASAR */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+        }
+
+        /* Banner */
+        .banner-container img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        /* Hint a: Navigation menggunakan Flexbox */
+        nav {
+            background-color: #888;
+            padding: 10px 50px;
+            display: flex;
+            justify-content: flex-end; /* Menu rata kanan */
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* Hint b: Layout dua kolom menggunakan Flexbox */
+        .main-wrapper {
+            display: flex;
+            min-height: 500px;
+        }
+
+        /* Kolom Biodata (Kiri) */
+        .sidebar-biodata {
+            flex: 1; 
+            background-color: #a2d9ce; /* Warna hijau toska sesuai gambar */
+            padding: 25px;
+        }
+
+        .foto-profil {
+            width: 150px;
+            height: auto;
+            border: 2px solid white;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Kolom Pengalaman Kerja (Kanan) */
+        .content-pengalaman {
+            flex: 2;
+            background-color: #ffffff;
+            padding: 25px;
+        }
+
+        /* Tabel Pengalaman */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th {
+            background-color: #a2d9ce;
+            text-align: left;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            vertical-align: top;
+            font-size: 14px;
+        }
+
+        /* Styling List di dalam Tabel */
+        .list-tugas {
+            margin: 5px 0 0 15px;
+            padding: 0;
+        }
+
+        .list-tugas li {
+            margin-bottom: 3px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #888;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner-container">
+        <img src="https://dinkes.inhukab.go.id/lirik/wp-content/uploads/sites/11/2019/07/cropped-banner-web-development.png" alt="Web Development Banner">
+    </div>
+
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">PRODUCTS</a>
+        <a href="#">CONTACT</a>
+    </nav>
+
+    <div class="main-wrapper">
+        
+        <section class="sidebar-biodata">
+            <h3>Biodata</h3>
+            <img src="https://alvinnugraha.my.id/assets/images/3d-hat-book.png" alt="Foto Profil" class="foto-profil">
+            
+            <p><strong>Hello, My name is Muhammad Alvin Nugraha</strong></p>
+            <p>Saya adalah seorang pengembang web yang berfokus pada teknologi WordPress dan pengembangan frontend.</p>
+        </section>
+
+        <section class="content-pengalaman">
+            <h3>Pengalaman Kerja</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Pekerjaan & Instansi</th>
+                        <th>Posisi & Detail Tugas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023 – 2024</td>
+                        <td><strong>Gamelab Indonesia</strong></td>
+                        <td>
+                            <strong>Reviewer Tugas - Program MSIB & Kelas Industri</strong>
+                            <ul class="list-tugas">
+                                <li>Mereview tugas peserta sesuai standar industri dan kurikulum.</li>
+                                <li>Memberikan evaluasi, umpan balik, dan rekomendasi peningkatan.</li>
+                                <li>Mendukung peningkatan kualitas pembelajaran berbasis industri.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Jan 2023 - Feb 2024</td>
+                        <td><strong>MAXIWEB, Semarang</strong></td>
+                        <td>
+                            <strong>Web Developer</strong>
+                            <ul class="list-tugas">
+                                <li>Mengembangkan dan mengelola website berbasis WordPress.</li>
+                                <li>Melakukan optimasi SEO untuk meningkatkan visibilitas website.</li>
+                                <li>Menangani troubleshooting serta perbaikan teknis.</li>
+                                <li>Berkolaborasi dalam tim untuk memenuhi target proyek.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Sep 2021 - Des 2021</td>
+                        <td><strong>MAXIWEB, Semarang</strong></td>
+                        <td>
+                            <strong>Internship Web Developer</strong>
+                            <ul class="list-tugas">
+                                <li>Menerapkan dasar-dasar pengembangan website WordPress.</li>
+                                <li>Membangun website sederhana dengan arahan mentor.</li>
+                                <li>Membantu resolving permasalahan teknis.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        Copyright Challenge Pemrograman Web
+    </footer>
+
+</body>
+</html>
